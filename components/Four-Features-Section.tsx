@@ -7,7 +7,7 @@ export default function FourSection() {
     <>
       <section
         id="features"
-        className="py-24  md:py-32 px-4 sm:px-6 lg:px-8 bg-linear-to-b from-slate-950 via-neutral-900 to-slate-950"
+        className="py-24  md:py-32 px-4 sm:px-6 lg:px-8 bg-neutral-950"
       >
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">

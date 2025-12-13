@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+
+.container {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 1rem;
+}
+
+.line {
+  font-family: 'Great Vibes', serif;
+  font-size: clamp(2rem, 4vw, 4rem);
+  color: #111;
+  line-height: 1.1;
+  display: inline-block;
+  text-align: center;
+  margin: 0.5rem 1rem;
+}
+
+.line.one {
+  animation: anione 30s linear infinite;
+}
+
+.line.two {
+  animation: anione 30s linear 1s infinite;
+}
+
+.line.three {
+  animation: anione 30s linear 2s infinite;
+}
+
+.line.four {
+  animation: anione 30s linear 3s infinite;
+}
+
+.line.five {
+  animation: anione 30s linear 4s infinite;
+}
+
+@keyframes anione {
+
+  0%,
+  100% {
+    color: #111;
+  }
+
+  5%,
+  95% {
+    color: #3b3643;
+  }
+
+  10%,
+  90% {
+    color: #897d9b;
+  }
+
+  15%,
+  85% {
+    color: #9b7d99;
+  }
+
+  20%,
+  80% {
+    color: #9b837d;
+  }
+
+  25%,
+  75% {
+    color: #999b7d;
+  }
+
+  30%,
+  70% {
+    color: #7d9b83;
+  }
+
+  35%,
+  65% {
+    color: #7d909b;
+  }
+
+  40%,
+  60% {
+    color: #837d9b;
+  }
+
+  50% {
+    color: #9b7d95;
+  }
+}

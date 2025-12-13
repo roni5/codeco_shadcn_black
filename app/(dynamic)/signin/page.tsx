@@ -37,34 +37,13 @@ export default async function SignInPage() {
               type="video/mp4"
             />
           </video>
-          <div className="absolute inset-0 bg-linear-to-br from-cyan-500/40 via-purple-500/40 via-pink-500/40 to-yellow-400/40" />
+          <div className="absolute inset-0 bg-linear-to-br from-cyan-500/40 via-purple-500/40  to-yellow-400/40 my-16" />
         </div>
         {/* </CHANGE> */}
-
         <FloatingCode />
-
-        {/* <nav className="container mx-auto px-4 py-6">
-          <div className="flex items-center justify-between">
-            <Link
-              href="/"
-              className="text-2xl font-bold text-white flex items-center gap-2"
-            >
-              <Shield className="w-8 h-8" />
-              Codeco
-            </Link>
-            <Link
-              href="/"
-              className="text-white/90 hover:text-white transition"
-            >
-              Back to Home
-            </Link>
-          </div>
-        </nav> */}
-        {/* </CHANGE> */}
-
         <main className="container mx-auto px-4 py-32 md:py-42 flex justify-center items-center min-h-[calc(100vh-200px)]">
           <div className="w-full max-w-4xl">
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 pb-4">
               {/* Main Profile Card */}
               <Card className="lg:col-span-2 bg-white/95 backdrop-blur border-0 shadow-2xl">
                 <CardHeader className="text-center pb-4">
@@ -167,7 +146,7 @@ export default async function SignInPage() {
               {/* Side Cards */}
               <div className="space-y-4">
                 {/* Security Card */}
-                <Card className="bg-gradient-to-br from-purple-600 to-pink-600 text-white border-0 shadow-lg p-6">
+                <Card className="bg-linear-to-br from-purple-600 to-pink-600 text-white border-0 shadow-lg p-6">
                   <Lock className="w-8 h-8 mb-4" />
                   <h3 className="font-bold text-lg mb-2">Secure Access</h3>
                   <p className="text-sm text-white/90">
@@ -209,28 +188,13 @@ export default async function SignInPage() {
             type="video/mp4"
           />
         </video>
-        <div className="absolute inset-0 bg-gradient-to-br from-cyan-500/40 via-purple-500/40 via-pink-500/40 to-yellow-400/40" />
+        <div className="absolute inset-0 bg-linear-to-br from-cyan-500/40 via-purple-500/40 to-yellow-400/40" />
       </div>
       {/* </CHANGE> */}
-
       <FloatingCode />
-
-      <nav className="container mx-auto px-4 py-6">
-        <div className="flex items-center justify-between">
-          <Link
-            href="/"
-            className="text-2xl font-bold text-white flex items-center gap-2"
-          >
-            <Shield className="w-8 h-8" />
-            Codeco
-          </Link>
-          <Link href="/" className="text-white/90 hover:text-white transition">
-            Back to Home
-          </Link>
-        </div>
-      </nav>
+      <div className="container mx-auto px-4 py-6">   
+      </div>
       {/* </CHANGE> */}
-
       <main className="container mx-auto px-4 py-12 flex justify-center items-center min-h-[calc(100vh-200px)]">
         <div className="w-full max-w-4xl">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
@@ -238,7 +202,7 @@ export default async function SignInPage() {
             <Card className="lg:col-span-2 bg-white/95 backdrop-blur border-0 shadow-2xl">
               <CardHeader className="text-center">
                 <div className="flex justify-center mb-4">
-                  <div className="bg-gradient-to-br from-purple-600 to-pink-600 rounded-full p-4">
+                  <div className="bg-linear-to-br from-purple-600 to-pink-600 rounded-full p-4">
                     <Shield className="w-12 h-12 text-white" />
                   </div>
                 </div>
@@ -276,7 +240,7 @@ export default async function SignInPage() {
                 {/* Features */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <div className="flex items-start gap-3 p-3 bg-gray-50 rounded-lg">
-                    <CheckCircle className="w-5 h-5 text-green-600 flex-shrink-0 mt-0.5" />
+                    <CheckCircle className="w-5 h-5 text-green-600 shrink-0 mt-0.5" />
                     <div>
                       <p className="font-semibold text-sm text-gray-900">
                         Secure Authentication
@@ -303,14 +267,14 @@ export default async function SignInPage() {
                   By signing in, you agree to our{' '}
                   <Link
                     href="/terms"
-                    className="text-purple-600 hover:underline"
+                    className="text-cyan-600 hover:underline"
                   >
                     Terms & Conditions
                   </Link>{' '}
                   and{' '}
                   <Link
                     href="/privacy"
-                    className="text-purple-600 hover:underline"
+                    className="text-cyan-600 hover:underline"
                   >
                     Privacy Policy
                   </Link>
@@ -342,7 +306,7 @@ export default async function SignInPage() {
 
               {/* Security Badge */}
               <Card className="bg-white/95 backdrop-blur border-0 shadow-lg p-6">
-                <Lock className="w-8 h-8 text-green-600 mb-4" />
+                <Lock className="w-8 h-8 text-cyan-600 mb-4 text-right" />
                 <h3 className="font-bold text-gray-900 text-lg mb-2">
                   Secure & Private
                 </h3>

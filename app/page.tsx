@@ -50,7 +50,7 @@ export default function HomePage() {
               <div className="sticky top-24">
                 <div className="relative group">
                   <div
-                    className="absolute inset-0 rounded-3xl p-[2px] opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                    className="absolute inset-0 rounded-3xl p-0.5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"
                     style={{
                       backgroundImage:
                         'linear-gradient(var(--border-angle), var(--color-primary), var(--color-secondary), var(--color-accent), var(--color-primary))',
@@ -73,7 +73,7 @@ export default function HomePage() {
 
             {/* Content */}
             <div className="lg:w-1/2">
-              <h3 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-8 md:mb-12 bg-gradient-to-r from-primary via-foreground to-accent bg-clip-text text-transparent">
+              <h3 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-8 md:mb-12 bg-linear-to-r from-primary via-foreground to-accent bg-clip-text text-transparent">
                 Get better insights to drive your business.
               </h3>
 

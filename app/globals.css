@@ -1,7 +1,10 @@
 @import "tailwindcss";
 
 
-
+html,
+body {
+  background-color: oklch(0.145 0 0);
+}
 /* single utilities layer with one set of keyframes and one animate utility */
 @layer utilities {
   @keyframes parallax {
