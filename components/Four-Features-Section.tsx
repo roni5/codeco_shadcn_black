@@ -113,7 +113,7 @@ export default function FourSection() {
           <div className="text-center mt-16">
             <button
               type="button"
-              className="px-8 py-4 bg-linear-to-br from-slate-900 to-indigo-950 text-white rounded-xl text-lg font-semibold hover:shadow-2xl hover:shadow-cyan-500/30 transition-all duration-300"
+              className="px-8 py-4 bg-neutral-950 text-white rounded-xl text-lg font-semibold  border border-neutral-700 rounded-full hover:border-white/50 hover:shadow-2xl hover:shadow-white/30 transition-all duration-300"
             >
               Learn More About the Platform
             </button>

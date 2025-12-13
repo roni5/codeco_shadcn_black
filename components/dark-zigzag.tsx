@@ -87,7 +87,7 @@ export default function DarkZigzag() {
             className="flex flex-col overflow-hidden rounded-md shadow-sm lg:flex-row"
           >
             <img
-              src="https://images.unsplash.com/photo-1762278804698-fc25d03b69e7?q=80&w=1632&auto=format&fit=crop"
+              src="/img/blackwhitetubes.jpeg"
               alt=""
               className="h-80 aspect-video"
             />
